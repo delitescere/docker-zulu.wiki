@@ -4,6 +4,13 @@
 
 We use an Alpine Linux with glibc base Docker image to build a minimal container for Java tasks and applications, running the best OpenJDK: Azul's [Zulu](https://zulu.org/).
 
+## Size
+
+JDK is ~156 MB
+JRE is ~68 MB
+
+Note: These change depending on the Alpine distribution, glibc, and the OpenJDK.
+
 ## JDK and JRE
 
 Two variants are supplied. One is the full Zulu OpenJDK and the other is Zulu JRE [compact3](https://docs.oracle.com/javase/8/docs/technotes/guides/compactprofiles/compactprofiles.html) profile. The compact3 profile is the heaviest of the three profiles for subsetted JRE and provides everything that most JVM components need. In future, the smaller profiles may also be provided, but the intention is to use Jigsaw from Java 9 to elimate anything that isn't required by each specific component.
