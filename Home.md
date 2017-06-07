@@ -6,8 +6,8 @@ We use an Alpine Linux with glibc base Docker image to build a minimal container
 
 ## Image Size
 
-* Docker image for [JDK](https://hub.docker.com/r/delitescere/jdk/) is ~156 MB
-* Docker image for [JRE CP3](https://hub.docker.com/r/delitescere/java/) is ~68 MB
+* Docker image for [JDK](https://hub.docker.com/r/delitescere/jdk/) is ~58 MB compressed
+* Docker image for [JRE CP3](https://hub.docker.com/r/delitescere/java/) is ~26 MB compressed
 
 Note: These change depending on the Alpine distribution, glibc, and the OpenJDK.
 
