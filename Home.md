@@ -11,3 +11,15 @@ Two variants are supplied. One is the full Zulu OpenJDK and the other is Zulu JR
 If you have a reasonable JVM component that only needs the Java runtime provided by compact3, use the "jre" Dockerfile. If you need more than that, use the "jdk" Dockerfile which comes with everything. You can use jdeps to determine if you only need more than the compact3 profile, or add the -profile compact3 option to your javac command.
 
 A huge thanks to the Zulu team at Azul Systems who have supplied the Zulu Embedded JRE compact3 profile build for Alpine Linux so everyone can benefit. If you use these images for production, I strongly encourage you to get a world-class support [subscription](https://www.azul.com/products/zulu/). NB: Even with a support subscription, Azul Systems does not support this Docker image, just the JVM within it running on Alpine Linux.
+
+## Who
+
+Project owner: [Josh Graham](http://grahamis.com/) (@delitescere)
+
+## Acknowledgements
+
+[Azul Systems, Inc](https://www.azul.com/) for [Zulu](http://zulu.org), their OpenJDK implementation and the gratis extra effort providing an embedded CP3 JRE.
+
+[Vlad Frolov](http://prostoksi.com/) ([@frol](https://github.com/frol)) for the Alpine image with glibc.
+
+The team at [Gliderlabs](http://gliderlabs.com/) ([@gliderlabs](https://github.com/gliderlabs)) for the initial inspiration, tireless efforts to the Docker ecosystem, and their Alpine Docker image.
