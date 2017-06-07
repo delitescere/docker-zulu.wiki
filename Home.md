@@ -31,4 +31,4 @@ Project owner: [Josh Graham](http://grahamis.com/) (@delitescere)
 
 [Vlad Frolov](http://prostoksi.com/) ([@frol](https://github.com/frol)) for the Alpine image with glibc.
 
-The team at [Gliderlabs](http://gliderlabs.com/) ([@gliderlabs](https://github.com/gliderlabs)) for the initial inspiration, tireless efforts to the Docker ecosystem, and their Alpine Docker image.
+The team at [Gliderlabs](http://gliderlabs.com/) ([@gliderlabs](https://github.com/gliderlabs)) for the initial inspiration, tireless efforts in the Docker ecosystem, and their Alpine Docker image.
