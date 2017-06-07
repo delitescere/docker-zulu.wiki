@@ -6,8 +6,8 @@ We use an Alpine Linux with glibc base Docker image to build a minimal container
 
 ## Size
 
-JDK is ~156 MB
-JRE is ~68 MB
+* JDK is ~156 MB
+* JRE is ~68 MB
 
 Note: These change depending on the Alpine distribution, glibc, and the OpenJDK.
 
